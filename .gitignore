@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.env.bak/
+.env.local/
+
+# gRPC generated cache
+src/generated/*_pb2.py
+src/generated/*_pb2_grpc.py
+# (можно удалить из ignore, если хочешь хранить их в репо)
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Bytecode
+*.egg-info/
+.eggs/
+
+# Unit test cache
+.tox/
+.pytest_cache/
+.coverage
+htmlcov/
